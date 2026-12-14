@@ -1,0 +1,19 @@
+# EDK II / Mu-Silicium build outputs
+Build/
+Conf/
+*.fd
+*.Fv
+*.FV
+*.fv
+*.cap
+*.dtb
+
+# Firmware inputs extracted from the owner's phone (see proprietary-files.txt)
+.cache/
+*.bin
+
+# Python / editor artifacts
+__pycache__/
+*.pyc
+.DS_Store
+.vscode/

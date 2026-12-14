@@ -1,0 +1,5 @@
+# Required firmware inputs: relative path | source | SHA-256 | consumer
+# These are extracted from the owner's phone (stock slot-b EDL dump /
+# vendor_boot + dtbo) and are never committed. Fill the SHA-256 column from
+# your own dump before building; the consumers refuse mismatched inputs.
+# REQUIRED: XBL/ABL firmware FV inputs, panel/touch firmware (sec_ts), Mali-G76 firmware, UFS provisioning.
